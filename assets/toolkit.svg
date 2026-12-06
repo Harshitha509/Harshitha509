@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="404" viewBox="0 0 1200 404" role="img" aria-labelledby="t d">
+  <title id="t">Toolkit</title>
+  <desc id="d">Languages: Python, TypeScript, SQL; Backend &amp; Data: FastAPI, PostgreSQL, SQLAlchemy, Alembic, SQLite, Redis, Pandas, NumPy; Ai · Ml · Retrieval: Sentence Transformers, Hugging Face, rank-bm25 (BM25), Cross-encoder reranking, SymPy, Groq · Gemini · Ollama; Interfaces &amp; Tooling: React, Vite, Recharts, Streamlit, Docker, Pytest, Matplotlib, Git</desc>
+  <style>
+    .serif { font-family: 'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, 'DejaVu Serif', serif; }
+    .mono  { font-family: ui-monospace, 'SFMono-Regular', 'Cascadia Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; }
+  </style>
+  <rect x="0.5" y="0.5" width="1199" height="403" rx="12" fill="#1F1F1D" stroke="#34332F"/>
+  <text x="48" y="58" class="mono" font-size="12" letter-spacing="2.5" fill="#8FA58A">LANGUAGES</text>
+  <line x1="48" y1="74.5" x2="296" y2="74.5" stroke="#34332F"/>
+  <text x="48" y="112" class="serif" font-size="20" fill="#EEE8DD">Python</text>
+  <text x="48" y="146" class="serif" font-size="20" fill="#EEE8DD">TypeScript</text>
+  <text x="48" y="180" class="serif" font-size="20" fill="#EEE8DD">SQL</text>
+  <text x="324" y="58" class="mono" font-size="12" letter-spacing="2.5" fill="#8FA58A">BACKEND &amp; DATA</text>
+  <line x1="324" y1="74.5" x2="572" y2="74.5" stroke="#34332F"/>
+  <text x="324" y="112" class="serif" font-size="20" fill="#EEE8DD">FastAPI</text>
+  <text x="324" y="146" class="serif" font-size="20" fill="#EEE8DD">PostgreSQL</text>
+  <text x="324" y="180" class="serif" font-size="20" fill="#EEE8DD">SQLAlchemy</text>
+  <text x="324" y="214" class="serif" font-size="20" fill="#EEE8DD">Alembic</text>
+  <text x="324" y="248" class="serif" font-size="20" fill="#EEE8DD">SQLite</text>
+  <text x="324" y="282" class="serif" font-size="20" fill="#EEE8DD">Redis</text>
+  <text x="324" y="316" class="serif" font-size="20" fill="#EEE8DD">Pandas</text>
+  <text x="324" y="350" class="serif" font-size="20" fill="#EEE8DD">NumPy</text>
+  <text x="600" y="58" class="mono" font-size="12" letter-spacing="2.5" fill="#8FA58A">AI · ML · RETRIEVAL</text>
+  <line x1="600" y1="74.5" x2="848" y2="74.5" stroke="#34332F"/>
+  <text x="600" y="112" class="serif" font-size="20" fill="#EEE8DD">Sentence Transformers</text>
+  <text x="600" y="146" class="serif" font-size="20" fill="#EEE8DD">Hugging Face</text>
+  <text x="600" y="180" class="serif" font-size="20" fill="#EEE8DD">rank-bm25 (BM25)</text>
+  <text x="600" y="214" class="serif" font-size="20" fill="#EEE8DD">Cross-encoder reranking</text>
+  <text x="600" y="248" class="serif" font-size="20" fill="#EEE8DD">SymPy</text>
+  <text x="600" y="282" class="serif" font-size="20" fill="#EEE8DD">Groq · Gemini · Ollama</text>
+  <text x="876" y="58" class="mono" font-size="12" letter-spacing="2.5" fill="#8FA58A">INTERFACES &amp; TOOLING</text>
+  <line x1="876" y1="74.5" x2="1124" y2="74.5" stroke="#34332F"/>
+  <text x="876" y="112" class="serif" font-size="20" fill="#EEE8DD">React</text>
+  <text x="876" y="146" class="serif" font-size="20" fill="#EEE8DD">Vite</text>
+  <text x="876" y="180" class="serif" font-size="20" fill="#EEE8DD">Recharts</text>
+  <text x="876" y="214" class="serif" font-size="20" fill="#EEE8DD">Streamlit</text>
+  <text x="876" y="248" class="serif" font-size="20" fill="#EEE8DD">Docker</text>
+  <text x="876" y="282" class="serif" font-size="20" fill="#EEE8DD">Pytest</text>
+  <text x="876" y="316" class="serif" font-size="20" fill="#EEE8DD">Matplotlib</text>
+  <text x="876" y="350" class="serif" font-size="20" fill="#EEE8DD">Git</text>
+</svg>
