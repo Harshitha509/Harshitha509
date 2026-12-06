@@ -33,12 +33,12 @@ I'm a final-year Information Science and Engineering student at BMS College of E
 <img src="./assets/section-work.svg" width="100%" alt="§ 02 — Selected work" />
 
 <p>
-  <a href="https://github.com/Harshitha509/retail-inventory"><img src="./assets/project-retail.svg" width="49%" alt="Fieldnote — Retail Inventory Intelligence. Inventory analytics on a validated CSV to PostgreSQL pipeline with atomic loads, row-level rejections and role-based access. FastAPI, PostgreSQL, SQLAlchemy, Alembic, React, TypeScript." /></a>
+  <a href="https://github.com/Harshitha509/retail-inventory"><img src="./assets/project-retail.svg" width="49%" alt="Fieldnote — Retail Inventory Intelligence. Inventory analytics on a validated CSV to PostgreSQL pipeline with atomic loads, row-level rejections and role-based access. FastAPI, PostgreSQL, Alembic, React, TypeScript." /></a>
   <a href="https://github.com/Harshitha509/groundtruth"><img src="./assets/project-groundtruth.svg" width="49%" alt="Groundtruth — Indian Legal Retrieval Benchmark. BM25, dense, hybrid and cross-encoder reranking, compared on the Industrial Relations Code, 2020. 100 queries; MRR rises from 0.77 with BM25 to 0.91 with reranking." /></a>
 </p>
 <p>
   <a href="https://github.com/Harshitha509/warmstart"><img src="./assets/project-warmstart.svg" width="49%" alt="Warmstart — LLM Caching Evaluation Framework. Replays 389 customer-support queries through exact and semantic caches; at a 0.85 similarity threshold, 0.77% of traffic received a false hit. Python, FastAPI, Redis, Sentence Transformers." /></a>
-  <a href="https://github.com/Harshitha509/seekho-math-tutor"><img src="./assets/project-tutor.svg" width="49%" alt="Seekho Maths Tutor — Handwritten Step-Checking Tutor. Reads a photo of handwritten working, finds the first wrong line with SymPy, then hints towards the fix without revealing the answer. Found the wrong line on 11 of 11 of my own samples." /></a>
+  <a href="https://github.com/Harshitha509/seekho-math-tutor"><img src="./assets/project-tutor.svg" width="49%" alt="Seekho Maths Tutor — Handwritten Step-Checking Tutor. Reads a photo of handwritten working, finds the first wrong line with SymPy, then gives hints without revealing the answer. Found the wrong line on 11 of 11 of my own samples." /></a>
 </p>
 
 <sub>Figures come from each repository's own results files and README. Fieldnote runs on synthetic data; Warmstart's cost figures are simulated; the tutor was tested only on my own handwriting.</sub>
@@ -48,7 +48,7 @@ I'm a final-year Information Science and Engineering student at BMS College of E
 
 <img src="./assets/section-toolkit.svg" width="100%" alt="§ 03 — Toolkit" />
 
-<img src="./assets/toolkit.svg" width="100%" alt="Languages: Python, TypeScript, SQL. Backend and data: FastAPI, PostgreSQL, SQLAlchemy, Alembic, SQLite, Redis, Pandas, NumPy. AI, ML and retrieval: Sentence Transformers, Hugging Face, rank-bm25, cross-encoder reranking, SymPy, Groq, Gemini and Ollama. Interfaces and tooling: React, Vite, Recharts, Streamlit, Docker, Pytest, Matplotlib, Git." />
+<img src="./assets/toolkit.svg" width="100%" alt="Languages: Python, TypeScript, SQL. Backend and data: FastAPI, PostgreSQL, SQLAlchemy, Alembic, SQLite, Redis, Pandas, NumPy. AI, ML and retrieval: Sentence Transformers, Hugging Face, rank-bm25, cross-encoders, SymPy, Groq, Gemini and Ollama. Interfaces and tooling: React, Vite, Recharts, Streamlit, Docker, Pytest, Matplotlib, Git." />
 
 <br />
 <br />
