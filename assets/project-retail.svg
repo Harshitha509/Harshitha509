@@ -1,19 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="460" height="320" viewBox="0 0 460 320" role="img" aria-labelledby="t d">
   <title id="t">Fieldnote</title>
-  <desc id="d">Fieldnote: Retail Inventory Intelligence. A validated CSV → PostgreSQL pipeline with atomic loads, row-level rejections and role-based access. 4 roles · 6 migrations · synthetic demo catalogue. Built with FastAPI · PostgreSQL · Alembic · React · TypeScript.</desc>
+  <desc id="d">Fieldnote: Retail Inventory Intelligence. Inventory analytics on a validated CSV → PostgreSQL pipeline with atomic loads, row-level rejections, role-based access. 17,035 rows · 0 inserts on replay · 84 tests in CI. Built with FastAPI · PostgreSQL · Alembic · React · TypeScript.</desc>
   <style>
     .serif { font-family: 'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, 'DejaVu Serif', serif; }
     .mono  { font-family: ui-monospace, 'SFMono-Regular', 'Cascadia Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; }
   </style>
   <rect x="0.5" y="0.5" width="459" height="319" rx="12" fill="#1F1F1D" stroke="#34332F"/>
-  <text x="28" y="44" class="mono" font-size="13" letter-spacing="2" fill="#9DB397">01 / DATA ENGINEERING</text>
+  <text x="28" y="44" class="mono" font-size="13" letter-spacing="2" fill="#9DB397">03 / DATA ENGINEERING</text>
   <text x="432" y="45" class="mono" font-size="17" fill="#9C978C" text-anchor="end">↗</text>
   <text x="26" y="94" class="serif" font-size="34" fill="#EEE8DD" letter-spacing="-0.4">Fieldnote</text>
   <text x="28" y="124" class="serif" font-size="17" font-style="italic" fill="#9C978C">Retail Inventory Intelligence</text>
-  <text x="28" y="166" class="serif" font-size="17" fill="#CAC4B8">A validated CSV → PostgreSQL pipeline</text>
-  <text x="28" y="191" class="serif" font-size="17" fill="#CAC4B8">with atomic loads, row-level rejections</text>
-  <text x="28" y="216" class="serif" font-size="17" fill="#CAC4B8">and role-based access.</text>
+  <text x="28" y="166" class="serif" font-size="17" fill="#CAC4B8">Inventory analytics on a validated CSV →</text>
+  <text x="28" y="191" class="serif" font-size="17" fill="#CAC4B8">PostgreSQL pipeline with atomic loads,</text>
+  <text x="28" y="216" class="serif" font-size="17" fill="#CAC4B8">row-level rejections, role-based access.</text>
   <line x1="28" y1="244.5" x2="432" y2="244.5" stroke="#34332F"/>
-  <text x="28" y="273" class="mono" font-size="13" fill="#9DB397">4 roles · 6 migrations · synthetic demo catalogue</text>
+  <text x="28" y="273" class="mono" font-size="13" fill="#9DB397">17,035 rows · 0 inserts on replay · 84 tests in CI</text>
   <text x="28" y="298" class="mono" font-size="12.5" fill="#9C978C">FastAPI · PostgreSQL · Alembic · React · TypeScript</text>
 </svg>
